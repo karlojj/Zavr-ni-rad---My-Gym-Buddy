@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/ic_home"
+        android:icon="@drawable/ic_baseline_home_24"
+        android:title="Početna"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/ic_workout"
+        android:icon="@drawable/ic_weight_svgrepo_com"
+        android:title="Treninzi"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/ic_meals"
+        android:icon="@drawable/ic_dining_meal_covered_svgrepo_com"
+        android:title="Prehrana"
+        tools:ignore="HardcodedText" />
+
+
+</menu>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pozadina"
+    tools:context=".bezopreme.nogebezopreme">
+
+    <TextView
+        android:id="@+id/naslov"
+        android:layout_width="409dp"
+        android:layout_height="74dp"
+        android:background="@color/naslov"
+        android:ems="10"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:inputType="textPersonName"
+        android:text="Noge - bez opreme"
+        android:textColor="@color/white"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.001" />
+
+    <Button
+        android:id="@+id/squats"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="Squats"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/naslov" />
+
+    <Button
+        android:id="@+id/sumosquats"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="Sumo Squats"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/squats" />
+
+    <Button
+        android:id="@+id/bulgariansquats"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="Bulgarian Splits"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/sumosquats" />
+
+    <Button
+        android:id="@+id/lunges"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="Lunges"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/bulgariansquats" />
+
+    <Button
+        android:id="@+id/calfraises"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="Calf Raises"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lunges" />
+
+    <Button
+        android:id="@+id/climbers"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="Climbers"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/calfraises" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

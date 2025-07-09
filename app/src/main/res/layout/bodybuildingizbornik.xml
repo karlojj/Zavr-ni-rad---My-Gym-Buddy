@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pozadina"
+    tools:context=".bodybuildingizbornik">
+
+    <TextView
+        android:id="@+id/naslov"
+        android:layout_width="409dp"
+        android:layout_height="74dp"
+        android:background="@color/naslov"
+        android:ems="10"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:inputType="textPersonName"
+        android:text="BODYBUILDING"
+        android:textColor="@color/white"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.001"
+
+        />
+
+
+    <Button
+        android:id="@+id/sopremom"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="S opremom"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintBottom_toTopOf="@+id/bezopreme"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.492"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/naslov" />
+
+    <Button
+        android:id="@+id/bezopreme"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="Bez opreme"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/sopremom"/>
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="348dp"
+        android:layout_height="76dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="(Prilikom uporabe sprava, ne koristite utege prekomjerene mase kako bi se ostvarilo najbolji ishod vježbi bez ikakvih ozljeda!)"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toTopOf="@+id/bezopreme"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.492"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/sopremom"
+        app:layout_constraintVertical_bias="0.085" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

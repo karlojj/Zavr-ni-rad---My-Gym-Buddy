@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="squatswithweights" type="id" />
+    <item name="lungeswithweights" type="id" />
+    <item name="legpress" type="id" />
+    <item name="lyinglegcurls" type="id" />
+    <item name="calveraiseswithweights" type="id" />
+    <item name="deadlift" type="id" />
+</resources>

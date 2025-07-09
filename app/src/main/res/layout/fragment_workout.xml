@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pozadina"
+    tools:context=".fragments.WorkoutFragment">
+
+    <TextView
+        android:id="@+id/naslov"
+        android:layout_width="409dp"
+        android:layout_height="74dp"
+        android:background="@color/naslov"
+        android:ems="10"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:inputType="textPersonName"
+        android:text="My Gym Buddy"
+        android:textColor="@color/white"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.001" />
+
+    <Button
+        android:id="@+id/bodybuilding"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="Bodybuilding"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintBottom_toTopOf="@+id/hiittrening"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.492"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/naslov" />
+
+    <Button
+        android:id="@+id/hiittrening"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="HIIT trening"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/bodybuilding"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pozadina"
+    tools:context=".sopremom.ledasopremom">
+
+    <TextView
+        android:id="@+id/naslov"
+        android:layout_width="409dp"
+        android:layout_height="74dp"
+        android:background="@color/naslov"
+        android:ems="10"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:inputType="textPersonName"
+        android:text="Leđa - s opremom"
+        android:textColor="@color/white"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.001" />
+
+    <Button
+        android:id="@+id/dumbbellshrugs"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="Dumbbell Shrugs"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/naslov" />
+
+    <Button
+        android:id="@+id/shoulderpress"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="Shoulder Press"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/dumbbellshrugs" />
+
+    <Button
+        android:id="@+id/tricepdumbbellextensions"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="Tricep Dumbbell Extensions"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/shoulderpress" />
+
+    <Button
+        android:id="@+id/lateralraises"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="Lateral Raises"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tricepdumbbellextensions" />
+
+    <Button
+        android:id="@+id/deadlifts"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="Deadlifts"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lateralraises" />
+
+    <Button
+        android:id="@+id/pullups"
+        android:layout_width="350dp"
+        android:layout_height="68dp"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/poppins_thin"
+        android:gravity="center"
+        android:text="Pull Ups"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/buttoni"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/deadlifts" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
